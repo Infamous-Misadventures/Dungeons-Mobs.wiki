@@ -30,6 +30,6 @@
 * Quick-Growing Vine
 * Poison-Quill Vine
 
-Miscellaneous Mobs:
+**Miscellaneous Mobs:**
 * Redstone Cube
 * Conjured Slime
