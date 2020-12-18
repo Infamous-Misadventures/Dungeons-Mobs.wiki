@@ -18,7 +18,7 @@
 * [Iceologer](https://minecraft.gamepedia.com/Minecraft_Dungeons:Iceologer)
 * [Windcaller](https://minecraft.gamepedia.com/Minecraft_Dungeons:Wind_Caller)
 * [Mountaineer](https://minecraft.gamepedia.com/Minecraft_Dungeons:Mountaineer)
-* [Armored_Mountaineer](https://minecraft.gamepedia.com/Minecraft_Dungeons:Armored_Mountaineer)
+* [Armored Mountaineer](https://minecraft.gamepedia.com/Minecraft_Dungeons:Armored_Mountaineer)
 
 **Golems:**
 * [Redstone Golem](https://minecraft.gamepedia.com/Minecraft_Dungeons:Redstone_Golem)
