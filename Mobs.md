@@ -11,6 +11,7 @@
 
 **Illagers:**
 * Armored Vindicator
+* Vindicator Chef
 * Royal Guard
 * Armored Pillager
 * Geomancer
